@@ -6,7 +6,7 @@ React + TypeScript + Vite で構築されています。
 
 ## 起動方法
 
-通常はリポジトリルートの Docker Compose でまとめて起動します。詳細は [../../docs/development-setup.md](../../docs/development-setup.md) を参照してください。
+通常はリポジトリルートの Docker Compose でまとめて起動します。詳細は [../docs/development-setup.md](../docs/development-setup.md) を参照してください。
 
 ```bash
 # リポジトリルートで
@@ -16,7 +16,7 @@ docker compose up --build -d policy-frontend policy-backend postgres-policy
 このフロントエンドのみを個別に起動する場合:
 
 ```bash
-cd policy/frontend
+cd frontend
 npm install
 npm run dev   # 既定ポート: 5174（Docker 経由の場合）
 ```
@@ -36,4 +36,4 @@ npm run dev   # 既定ポート: 5174（Docker 経由の場合）
 ## 設計上の注意
 
 - このフロントエンドの GitHub クライアントは**読み取り専用**です。文言の変更はローカルで即時反映されるのではなく、バックエンド経由で**新しいブランチへのコミット → Pull Request 提案**という形で行われます。
-- GitHub への通信（コミットや PR 作成・更新）はバックエンド（`policy/backend`）内で直接実行されます。
+- GitHub への通信（コミットや PR 作成・更新）はバックエンド（`backend/`）内で直接実行されます。

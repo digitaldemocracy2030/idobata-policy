@@ -1,0 +1,17 @@
+{
+  "editor.indentSize": 2,
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.biome": "explicit",
+    "source.organizeImports.biome": "explicit",
+    "source.addMissingImports": "always",
+    "source.fixAll.eslint": "never"
+  },
+  "[javascript][typescript][javascriptreact][typescriptreact][json][jsonc]": {
+    "editor.defaultFormatter": "biomejs.biome"
+  },
+  "biome.lspBin": "./node_modules/.bin/biome",
+  "biome.enabled": true,
+  "prettier.enable": false,
+  "deno.enable": false
+}

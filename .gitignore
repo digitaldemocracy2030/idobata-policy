@@ -1,4 +1,7 @@
 .DS_Store
+.env
+node_modules/
+*/**/package-lock.json
 
-# Ignore backend secrets directory
+# GitHub App の秘密鍵
 backend/secrets/

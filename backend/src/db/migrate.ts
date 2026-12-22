@@ -12,7 +12,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 // Load environment variables from the root .env file
-const envPath = path.resolve(__dirname, "../../../../.env"); // Adjusted path to point to the project root .env
+const envPath = path.resolve(__dirname, "../../../.env"); // Project root .env
 const envConfig = dotenv.config({ path: envPath });
 
 if (envConfig.error) {

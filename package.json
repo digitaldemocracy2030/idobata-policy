@@ -1,0 +1,35 @@
+{
+  "name": "idobata-policy",
+  "version": "1.0.0",
+  "author": "",
+  "license": "GPL-3.0-only",
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "knip": "^6.57.0"
+  },
+  "workspaces": ["backend", "frontend"],
+  "scripts": {
+    "check": "npm run lint && npm run typecheck && npm run test",
+    "test": "npm run test -ws",
+    "typecheck": "npm run typecheck -ws",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "knip": "knip",
+    "knip:fix": "knip --fix"
+  },
+  "overrides": {
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "^6.1.6"
+    },
+    "@esbuild-kit/core-utils": {
+      "esbuild": "^0.25.12"
+    },
+    "node-html-parser": {
+      "css-select": "^7.0.0"
+    },
+    "nodemon": {
+      "minimatch": "^11.0.8"
+    }
+  },
+  "private": true
+}
