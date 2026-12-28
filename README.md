@@ -3,6 +3,8 @@
 > **この repo は、[いどばた本家](https://github.com/digitaldemocracy2030/idobata) の `policy/` を履歴ごと分けたものです（2026-12-23）。**
 > 今後の扱い（開発を続けるか、public archive にするか）は検討中です。開発の中心は、[いどばたビジョン](https://github.com/digitaldemocracy2030/idobata)に移っています。
 
+いどばた全体の案内（活用事例や、目的に合うアプリケーションの探し方）は、[dd2030.org のいどばたのページ](https://dd2030.org/idobata/)にあります。
+
 Web で公開した文書（Markdown）を読みながら AI と話し、改善の提案を GitHub の Pull Request として出せるアプリケーションです。政策の案に限らず、「叩き台をみんなで更新する」使い方ができます。[デジタル民主主義2030](https://dd2030.org/) のプロジェクトで作られました。
 
 1. 文書を Web で公開し、誰でも読めるようにする
